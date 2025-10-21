@@ -1,0 +1,62 @@
+.cell {
+  width: 30px;
+  height: 30px;
+  background-color: var(--color-muted);
+  border: 2px outset var(--color-card);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 18px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.cell:active {
+  border-style: inset;
+}
+
+.revealed {
+  background-color: var(--color-secondary);
+  border: 1px solid var(--color-border);
+}
+
+.mine {
+  background-color: var(--color-destructive);
+}
+
+.flagged::after {
+  content: "🚩";
+}
+
+.value1 {
+  color: blue;
+}
+
+.value2 {
+  color: green;
+}
+
+.value3 {
+  color: red;
+}
+
+.value4 {
+  color: darkblue;
+}
+
+.value5 {
+  color: darkred;
+}
+
+.value6 {
+  color: darkcyan;
+}
+
+.value7 {
+  color: black;
+}
+
+.value8 {
+  color: gray;
+}

@@ -1,0 +1,32 @@
+.button {
+  background-color: var(--color-muted);
+  border: 2px outset var(--color-card);
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-size: 14px;
+  outline: none;
+  user-select: none;
+}
+
+.button:active {
+  border-style: inset;
+}
+
+.difficulty {
+  padding: 6px 12px;
+}
+
+.difficulty.active {
+  border-style: inset;
+  background-color: var(--color-accent);
+}
+
+.reset {
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

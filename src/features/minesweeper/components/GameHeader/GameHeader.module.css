@@ -1,0 +1,10 @@
+.gameHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--color-muted);
+  padding: 10px;
+  margin-bottom: 16px;
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius);
+}

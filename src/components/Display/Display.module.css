@@ -1,0 +1,10 @@
+.display {
+  background-color: var(--color-foreground);
+  color: var(--color-destructive);
+  font-family: var(--font-mono);
+  font-size: 24px;
+  padding: 5px 10px;
+  border-radius: var(--radius);
+  min-width: 80px;
+  text-align: center;
+}
